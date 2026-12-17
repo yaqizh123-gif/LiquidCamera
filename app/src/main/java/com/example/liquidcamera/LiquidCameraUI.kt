@@ -383,7 +383,7 @@ fun LiquidCameraScreen(
                 add(GlassMenuItem("level", "LEVEL", Icons.Rounded.LinearScale, showLevel))
                 add(GlassMenuItem("format", if (useHeif) "HEIF" else "JPEG", Icons.Rounded.HighQuality, useHeif))
                 if (features.supports4K) {
-                    add(GlassMenuItem("4k", "4K VIDEO", Icons.Rounded.FourK, use4K))
+                    add(GlassMenuItem("4k", "4K VIDEO", Icons.Rounded.Videocam, use4K))
                 }
             }
 
